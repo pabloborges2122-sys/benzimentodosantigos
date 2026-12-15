@@ -13,24 +13,16 @@
      botão verde, pacotes em fundo escuro. Fontes servidas do próprio site (pasta fonts/), nada de Google Fonts:
      fonte externa vira caixinha no navegador do Instagram. -->
 
-<!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1823577292085446');
-fbq('track', 'PageView');
-</script>
+<!-- Pixel do Meta via Zuptos (15/12): o px.js carrega o pixel 1823577292085446 e manda PageView/ViewContent
+     pelo navegador e pelo servidor (API de Conversoes). O fbq manual saiu porque, se o pixel ja estiver
+     iniciado na pagina, o px.js nao faz nada. -->
+<script src="https://gateway.zuptos.com.br/v1/px.js?c=b733c023-7a3b-4b5f-a781-bf3310e78c58" async defer></script>
 <noscript><img height="1" width="1" style="display:none"
 src="https://www.facebook.com/tr?id=1823577292085446&ev=PageView&noscript=1"
 /></noscript>
 <!-- End Meta Pixel Code -->
-<!-- UTMIFY: cole aqui -->
+<!-- ZUPTOS Trackeamento: script de UTMs (leva as UTMs do anúncio até o checkout; 15/12) -->
+<script src="https://track.zuptos.com.br/v1/t.js" async defer></script>
 <!-- CLARITY: cole aqui -->
 
 <style>
