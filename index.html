@@ -13,16 +13,23 @@
      botão verde, pacotes em fundo escuro. Fontes servidas do próprio site (pasta fonts/), nada de Google Fonts:
      fonte externa vira caixinha no navegador do Instagram. -->
 
-<!-- Pixel do Meta via Zuptos (15/12): o px.js carrega o pixel 1823577292085446 e manda PageView/ViewContent
-     pelo navegador e pelo servidor (API de Conversoes). O fbq manual saiu porque, se o pixel ja estiver
-     iniciado na pagina, o px.js nao faz nada. -->
-<script src="https://gateway.zuptos.com.br/v1/px.js?c=b733c023-7a3b-4b5f-a781-bf3310e78c58" async defer></script>
+<!-- Meta Pixel do Guia (18/12): direto na pagina. O checkout da Ticto usa o mesmo pixel e manda o Purchase. -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1823577292085446');
+fbq('track', 'PageView');
+</script>
 <noscript><img height="1" width="1" style="display:none"
 src="https://www.facebook.com/tr?id=1823577292085446&ev=PageView&noscript=1"
 /></noscript>
 <!-- End Meta Pixel Code -->
-<!-- ZUPTOS Trackeamento: script de UTMs (leva as UTMs do anúncio até o checkout; 15/12) -->
-<script src="https://track.zuptos.com.br/v1/t.js" async defer></script>
 <!-- CLARITY: cole aqui -->
 
 <style>
@@ -248,8 +255,8 @@ footer p+p{margin-top:7px}
 
 <!-- 2. TEXTO PASSANDO -->
 <div class="corre" aria-hidden="true"><div class="corre-trilho">
-  <span>+60 benzimentos para a casa<i>✦</i>A erva, a reza e o gesto<i>✦</i>Serve para qualquer fé<i>✦</i>Chega no seu WhatsApp na hora<i>✦</i>Garantia de 7 dias<i>✦</i></span>
-  <span>+60 benzimentos para a casa<i>✦</i>A erva, a reza e o gesto<i>✦</i>Serve para qualquer fé<i>✦</i>Chega no seu WhatsApp na hora<i>✦</i>Garantia de 7 dias<i>✦</i></span>
+  <span>+60 benzimentos para a casa<i>✦</i>A erva, a reza e o gesto<i>✦</i>Serve para qualquer fé<i>✦</i>Chega no seu e-mail na hora<i>✦</i>Garantia de 7 dias<i>✦</i></span>
+  <span>+60 benzimentos para a casa<i>✦</i>A erva, a reza e o gesto<i>✦</i>Serve para qualquer fé<i>✦</i>Chega no seu e-mail na hora<i>✦</i>Garantia de 7 dias<i>✦</i></span>
 </div></div>
 
 <!-- 3. TOPO -->
@@ -264,7 +271,7 @@ footer p+p{margin-top:7px}
     </div>
     <div class="acao">
       <a class="btn" id="cta-topo" href="#completo" data-cta="topo">Quero benzer minha casa<small>pacote completo por R$ 37 · acesso na hora</small></a>
-      <p class="oks"><span>Pagamento único</span><span>Chega no WhatsApp</span><span>7 dias de garantia</span></p>
+      <p class="oks"><span>Pagamento único</span><span>Chega no e-mail</span><span>7 dias de garantia</span></p>
     </div>
   </div>
 </header>
@@ -342,7 +349,7 @@ footer p+p{margin-top:7px}
       <li><span>Serve para qualquer fé</span></li>
       <li><span>Lê no celular ou imprime</span></li>
     </ul>
-    <p class="zap"><span class="zap-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="#fff" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></span><span>Você recebe tudo na hora, no seu WhatsApp, logo depois do pagamento.</span></p>
+    <p class="zap"><span class="zap-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7l8.5 6 8.5-6"/></svg></span><span>Você recebe tudo na hora, no seu e-mail, logo depois do pagamento.</span></p>
     <div class="acao"><a class="btn" href="#completo" data-cta="por-dentro">Quero os +60 benzimentos<small>acesso na hora no celular</small></a></div>
   </div>
 </section>
@@ -409,7 +416,7 @@ footer p+p{margin-top:7px}
       <p class="por">Por apenas</p>
       <p class="preco"><sup>R$</sup><span data-preco="completo">37,00</span></p>
       <p class="unico">Pagamento único</p>
-      <a class="btn" href="#checkout-completo" data-checkout="completo" data-cta="completo">Quero o pacote completo<small>com os 3 bônus</small></a>
+      <a class="btn" href="https://payment.ticto.app/O7ABD556F" data-checkout="completo" data-cta="completo">Quero o pacote completo<small>com os 3 bônus</small></a>
       <p class="agora">⚡ APROVEITE AGORA: esse preço é só nesta página.</p>
       <p class="seguro"><span>🔒 Compra segura</span><span>Pix ou cartão</span><span>Acesso na hora</span></p>
     </div>
@@ -458,7 +465,7 @@ footer p+p{margin-top:7px}
       <details><summary>Preciso de altar ou objetos especiais?</summary><div class="resp"><p>Não. Você usa ervas, um pouco de sal grosso, uma vasilha e, para defumar, um prato de barro. Tudo coisa de casa.</p></div></details>
       <details><summary>Onde eu acho as ervas?</summary><div class="resp"><p>Arruda, guiné, alecrim e manjericão se acham na feira, no mercado e em casa de produtos naturais. O bônus 3 ensina a plantar em vaso.</p></div></details>
       <details><summary>Tenho medo de fazer errado.</summary><div class="resp"><p>Cada benzimento vem na ordem: a erva, o gesto, a reza e o que fazer depois. E o que vale mais é a intenção com que você faz.</p></div></details>
-      <details><summary>Como eu recebo?</summary><div class="resp"><p>Assim que o pagamento é aprovado, o acesso chega no seu WhatsApp. Abre no celular, sem baixar aplicativo, e dá para imprimir.</p></div></details>
+      <details><summary>Como eu recebo?</summary><div class="resp"><p>Assim que o pagamento é aprovado, o acesso chega no seu e-mail. Abre no celular, sem baixar aplicativo, e dá para imprimir.</p></div></details>
       <details><summary>Vou pagar todo mês?</summary><div class="resp"><p>Não. É pagamento único, e o acesso é para sempre.</p></div></details>
     </div>
   </div>
@@ -492,7 +499,7 @@ footer p+p{margin-top:7px}
 <script>
 const CONFIG = {
   precos: { completo: "37,00" },
-  checkout: { completo: "https://app.zuptos.com.br/checkout/ecc3c7595b5333bf" }, // Zuptos (14/12)
+  checkout: { completo: "https://payment.ticto.app/O7ABD556F" }, // Ticto (18/12)
   depoimentosReais: false, // true depois de trocar os modelos pelos depoimentos reais
 };
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
