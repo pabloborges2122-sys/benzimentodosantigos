@@ -30,7 +30,12 @@ fbq('track', 'PageView');
 src="https://www.facebook.com/tr?id=1823577292085446&ev=PageView&noscript=1"
 /></noscript>
 <!-- End Meta Pixel Code -->
-<!-- CLARITY: cole aqui -->
+<script>
+(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zmiwwu994e");
+clarity("set","pagina","guia-benzimento");
+</script>
 
 <style>
 @font-face{font-family:"Montserrat";src:url(fonts/montserrat.woff2) format("woff2");font-weight:100 900;font-display:swap}
@@ -263,6 +268,26 @@ section{padding:38px 0}
 .plano img{width:44%;margin:14px auto 12px}
 .taxa{font-size:13px;color:#cdb9a6;margin-top:6px}
 .bon .pr s,.bon .pr span{white-space:nowrap}
+
+/* v9 (21/12) */
+.hero-img.png{margin:10px -6px 0}
+.hero-img.png img{aspect-ratio:1/1;object-fit:contain;border-radius:0;box-shadow:none;filter:drop-shadow(0 14px 18px rgba(60,20,10,.18))}
+.sinais.curto{margin-top:18px}
+.ervas{background:#f7efe2}
+.ervas .prateleira{margin:18px -10px 0}
+.ervas .prateleira img{width:100%;aspect-ratio:3/2;object-fit:contain}
+.servicos{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:10px}
+.servicos li{background:#fff;border:1px solid var(--linha);border-radius:12px;padding:11px 12px;box-shadow:0 4px 12px -9px rgba(60,20,10,.35);line-height:1.25}
+.servicos b{display:block;font-family:var(--titulo);font-weight:900;font-size:16px;color:var(--verde-esc)}
+.servicos span{font-size:14.5px;font-weight:700;color:var(--tinta-2)}
+.erro{margin-top:16px;background:#fff;border:2px dashed var(--verm-2);border-radius:14px;padding:14px 15px;font-size:16px;line-height:1.4;text-align:center}
+.erro b{color:var(--verm)}
+.capas-corre{overflow:hidden;margin:20px -16px 4px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.capas-trilho{display:flex;gap:14px;width:max-content;animation:corre 18s linear infinite;will-change:transform;pointer-events:none;padding:8px 0 18px}
+.capas-trilho img{width:150px;height:200px;object-fit:cover;border-radius:10px;box-shadow:0 12px 22px -10px rgba(40,22,4,.6)}
+@media (prefers-reduced-motion:reduce){.capas-trilho{animation:none}}
+.dentro-tit{margin-top:26px;font-size:22px;text-align:center}
+.brinde em s{opacity:.8;margin-right:4px;font-weight:800}
 </style>
 </head>
 <body>
@@ -275,10 +300,9 @@ section{padding:38px 0}
   <div class="wrap">
     <span class="olho">Guia de Benzimento dos Antigos</span>
     <h1>Sua casa anda pesada? <mark>Benza do jeito da vó</mark> em 5 minutos</h1>
-    <p class="sub"><b>+60 rezas, banhos e defumações</b> para deixar a casa leve, com o que você tem no quintal.</p>
-    <div class="hero-img">
-      <img src="assets/hero-guia.webp" width="1080" height="1080" alt="Seu Antônio segurando o celular com o Guia de Benzimento dos Antigos e um ramo de arruda e alecrim" fetchpriority="high">
-      <div class="selo" aria-hidden="true"><small>só hoje</small><b>-81%</b></div>
+    <p class="sub"><b>+60 rezas, banhos e defumações</b> com a erva certa para cada coisa, usando o que você tem no quintal.</p>
+    <div class="hero-img png">
+      <img src="assets/w/topo-guia-3-900.webp" srcset="assets/w/topo-guia-3-600.webp 600w, assets/w/topo-guia-3-900.webp 900w, assets/w/topo-guia-3-1200.webp 1200w" sizes="(max-width:560px) 100vw, 560px" width="1200" height="1200" alt="O Guia de Benzimento dos Antigos no celular, com as ervas e os 3 presentes" fetchpriority="high">
     </div>
     <div class="acao">
       <a class="btn" id="cta-topo" href="#preco" data-cta="topo">Quero benzer minha casa<small>por R$ 37 · acesso na hora no celular</small></a>
@@ -298,15 +322,31 @@ section{padding:38px 0}
   <div class="wrap">
     <span class="olho">Preste atenção</span>
     <h2>Sua casa está <span class="v">pedindo um benzimento</span> se…</h2>
-    <ul class="sinais">
+    <ul class="sinais curto">
       <li>Todo mundo chega bem e, em casa, começa a briga por nada</li>
       <li>O ar fica pesado, mesmo com tudo limpo e arrumado</li>
-      <li>Depois de certa visita, a casa nunca mais foi a mesma</li>
-      <li>As crianças andam agitadas e ninguém dorme direito</li>
-      <li>O dinheiro entra e some, e as portas parecem fechadas</li>
       <li>Você sente o olho gordo, mas não sabe o que fazer</li>
     </ul>
-    <p class="virada">A vó resolvia isso com <mark>um raminho e uma reza.</mark></p>
+    <p class="virada">A vó resolvia isso com <mark>um raminho e uma reza.</mark><br>Mas não era qualquer raminho.</p>
+  </div>
+</section>
+
+<!-- v9. CADA ERVA TEM O SEU SERVIÇO -->
+<section class="ervas">
+  <div class="wrap">
+    <span class="olho">O que a vó sabia</span>
+    <h2>Quem usa a erva errada benze, benze… <mark>e a casa continua pesada</mark></h2>
+    <figure class="prateleira"><img src="assets/w/ervas-prateleira-900.webp" srcset="assets/w/ervas-prateleira-600.webp 600w, assets/w/ervas-prateleira-900.webp 900w, assets/w/ervas-prateleira-1200.webp 1200w" sizes="(max-width:560px) 100vw, 560px" width="1200" height="800" alt="Seis ramos de ervas numa prateleira, cada um com o seu serviço" loading="lazy"></figure>
+    <ul class="servicos">
+      <li><b>Arruda</b><span>corta o olho gordo na porta</span></li>
+      <li><b>Guiné</b><span>tira o peso dos cantos</span></li>
+      <li><b>Alecrim</b><span>acalma o clima de briga</span></li>
+      <li><b>Manjericão</b><span>chama a fartura</span></li>
+      <li><b>Lavanda</b><span>noite tranquila</span></li>
+      <li><b>Camomila</b><span>criança agitada</span></li>
+    </ul>
+    <p class="erro">O erro mais comum: <b>pedir fartura pra arruda.</b> Arruda é erva de corte. Ela corta, não chama.</p>
+    <p class="sub">No guia, você toca no que a casa está pedindo e <b>vai direto à erva certa</b>, com a reza e o gesto.</p>
   </div>
 </section>
 
@@ -314,8 +354,13 @@ section{padding:38px 0}
 <section>
   <div class="wrap">
     <span class="olho">Tudo o que você vai receber</span>
-    <h2>Veja como é <mark>por dentro</mark></h2>
-    <p class="sub">Abre direto no celular, <b>sem baixar nada</b>. E também vem em PDF, para quem prefere imprimir.</p>
+    <h2>O guia + <mark>3 presentes</mark></h2>
+    <p class="sub">Tudo no mesmo acesso, <b>no seu celular</b>. E também em PDF, para quem prefere imprimir.</p>
+    <div class="capas-corre" aria-hidden="true"><div class="capas-trilho">
+      <img src="assets/w/capa-guia.webp" alt="" loading="lazy"><img src="assets/w/capa-bonus-1.webp" alt="" loading="lazy"><img src="assets/w/capa-12-ervas.webp" alt="" loading="lazy"><img src="assets/w/capa-bonus-2.webp" alt="" loading="lazy"><img src="assets/w/capa-bonus-3.webp" alt="" loading="lazy">
+      <img src="assets/w/capa-guia.webp" alt="" loading="lazy"><img src="assets/w/capa-bonus-1.webp" alt="" loading="lazy"><img src="assets/w/capa-12-ervas.webp" alt="" loading="lazy"><img src="assets/w/capa-bonus-2.webp" alt="" loading="lazy"><img src="assets/w/capa-bonus-3.webp" alt="" loading="lazy">
+    </div></div>
+    <h3 class="dentro-tit">Veja como é <mark>por dentro</mark></h3>
     <ul class="telas" id="telas" tabindex="0" aria-label="Telas do guia">
       <li class="tela"><div class="cel"><img src="assets/tela-situacoes.webp" width="620" height="1190" alt="Tela do guia com as situações da casa" loading="lazy"></div><h3>O que a sua casa está pedindo?</h3><p>Toque na situação e vá direto ao benzimento.</p></li>
       <li class="tela"><div class="cel"><img src="assets/tela-fazer.webp" width="620" height="1190" alt="Tela do guia com as palavras do benzimento em letra grande" loading="lazy"></div><h3>Fazer agora</h3><p>Um passo por vez, com letra grande, para usar com o ramo na mão.</p></li>
@@ -363,9 +408,9 @@ section{padding:38px 0}
         <li>Como benzer do zero, para quem nunca benzeu</li>
         <li>Lê no celular ou imprime</li>
       </ul>
-      <p class="brinde"><span><small>Bônus 1</small>Ritual da Casa Nova</span><em>GRÁTIS</em></p>
-      <p class="brinde"><span><small>Bônus 2</small>Os 7 Cheiros que Acalmam a Casa</span><em>GRÁTIS</em></p>
-      <p class="brinde"><span><small>Bônus 3</small>Horta de Proteção em Vaso</span><em>GRÁTIS</em></p>
+      <p class="brinde"><span><small>Bônus 1</small>Ritual da Casa Nova</span><em><s>R$ 37</s>GRÁTIS</em></p>
+      <p class="brinde"><span><small>Bônus 2</small>Os 7 Cheiros que Acalmam a Casa</span><em><s>R$ 27</s>GRÁTIS</em></p>
+      <p class="brinde"><span><small>Bônus 3</small>Horta de Proteção em Vaso</span><em><s>R$ 37</s>GRÁTIS</em></p>
       <ul class="check" style="margin-top:12px">
         <li>Acesso para sempre · pagamento único</li>
         <li>Garantia de 7 dias</li>
@@ -433,21 +478,6 @@ section{padding:38px 0}
   </div>
 </section>
 
-<!-- 10. BÔNUS -->
-<section class="rosa">
-  <div class="wrap">
-    <span class="olho">De presente, junto com o guia</span>
-    <h2>Você ainda ganha <span class="v">3 bônus</span> de presente</h2>
-    <figure class="bonus-img"><img src="assets/presentes.webp" width="1024" height="688" alt="As capas dos 3 bônus" loading="lazy"></figure>
-    <div class="bonus">
-      <div class="bon"><div class="num"><small>BÔNUS</small><b>1</b></div><div><h3>Ritual da Casa Nova</h3><p>Como benzer a casa na mudança, na reforma ou na chegada de um bebê.</p><p class="pr"><s>R$ 37</s><span>HOJE: GRÁTIS</span></p></div></div>
-      <div class="bon"><div class="num"><small>BÔNUS</small><b>2</b></div><div><h3>Os 7 Cheiros que Acalmam a Casa</h3><p>Defumações para as noites de briga ou de agitação.</p><p class="pr"><s>R$ 27</s><span>HOJE: GRÁTIS</span></p></div></div>
-      <div class="bon"><div class="num"><small>BÔNUS</small><b>3</b></div><div><h3>Horta de Proteção em Vaso</h3><p>As 12 ervas de proteção plantadas em vaso, até em apartamento.</p><p class="pr"><s>R$ 37</s><span>HOJE: GRÁTIS</span></p></div></div>
-    </div>
-    <div class="acao"><a class="btn" href="https://payment.ticto.app/O7ABD556F" data-checkout="completo" data-cta="bonus">Quero o guia + 3 bônus<small>por R$ 37 · pagamento único</small></a></div>
-  </div>
-</section>
-
 <!-- 13. SEU ANTÔNIO -->
 <section>
   <div class="wrap">
@@ -483,7 +513,7 @@ section{padding:38px 0}
 <!-- 15. FINAL -->
 <section class="rosa final">
   <div class="wrap">
-    <h2>Neste fim de semana, sua casa pode estar <mark>leve de novo</mark></h2>
+    <h2>Ainda hoje, sua casa pode estar <mark>leve de novo</mark></h2>
     <figure class="final-img"><img src="assets/casa-leve.webp" width="896" height="1120" alt="Mulher sorrindo ao abrir a janela de casa, com ervas no parapeito" loading="lazy"></figure>
     <div class="acao">
       <a class="btn" href="https://payment.ticto.app/O7ABD556F" data-checkout="completo" data-cta="final">Quero benzer minha casa<small>por R$ 37 · acesso na hora</small></a>
