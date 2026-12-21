@@ -329,7 +329,6 @@ section{padding:38px 0}
       <li>O ar fica pesado, mesmo com tudo limpo e arrumado</li>
       <li>Você sente o olho gordo, mas não sabe o que fazer</li>
     </ul>
-    <p class="virada">A vó resolvia isso com <mark>um raminho e uma reza.</mark><br>Mas não era qualquer raminho.</p>
   </div>
 </section>
 
@@ -461,25 +460,6 @@ section{padding:38px 0}
   </div>
 </section>
 
-<!-- 6. MAPA DA CASA -->
-<section>
-  <div class="wrap">
-    <span class="olho">Toque e veja</span>
-    <h2>Tem benzimento para <mark>cada canto da casa</mark></h2>
-    <div class="comodos" role="tablist" aria-label="Cômodos da casa">
-      <button role="tab" aria-selected="true" data-c="porta">🚪 Porta</button>
-      <button role="tab" aria-selected="false" data-c="sala">🛋️ Sala</button>
-      <button role="tab" aria-selected="false" data-c="quarto">🛏️ Quarto</button>
-      <button role="tab" aria-selected="false" data-c="criancas">🧸 Crianças</button>
-      <button role="tab" aria-selected="false" data-c="cozinha">🍲 Cozinha</button>
-      <button role="tab" aria-selected="false" data-c="quintal">🌿 Quintal</button>
-    </div>
-    <div class="painel" id="painel" role="tabpanel" aria-live="polite"></div>
-    <p class="mais">E mais: começo de mês, casa nova, trabalho e caminhos.</p>
-    <div class="acao"><a class="btn" href="https://payment.ticto.app/O7ABD556F" data-checkout="completo" data-cta="mapa">Quero benzer cada canto<small>por R$ 37 · acesso na hora</small></a></div>
-  </div>
-</section>
-
 <!-- 13. SEU ANTÔNIO -->
 <section>
   <div class="wrap">
@@ -505,9 +485,7 @@ section{padding:38px 0}
       <details><summary>Preciso de altar ou objetos especiais?</summary><div class="resp"><p>Não. Você usa ervas, um pouco de sal grosso, uma vasilha e, para defumar, um prato de barro. Tudo coisa de casa.</p></div></details>
       <details><summary>Onde eu acho as ervas?</summary><div class="resp"><p>Arruda, guiné, alecrim e manjericão se acham na feira, no mercado e em casa de produtos naturais. O bônus 3 ensina a plantar em vaso.</p></div></details>
       <details><summary>Tenho medo de fazer errado.</summary><div class="resp"><p>Cada benzimento vem na ordem: a erva, o gesto, a reza e o que fazer depois. E o que vale mais é a intenção com que você faz.</p></div></details>
-      <details><summary>Chega um livro pelo correio?</summary><div class="resp"><p>Não. O guia é digital: você abre no celular assim que o pagamento é aprovado, sem frete e sem esperar. Se gostar de papel, é só imprimir o PDF que vem junto.</p></div></details>
       <details><summary>Como eu recebo?</summary><div class="resp"><p>Assim que o pagamento é aprovado, o acesso chega no seu e-mail. Abre no celular, sem baixar aplicativo, e dá para imprimir.</p></div></details>
-      <details><summary>Vou pagar todo mês?</summary><div class="resp"><p>Não. É pagamento único, e o acesso é para sempre.</p></div></details>
     </div>
   </div>
 </section>
@@ -569,25 +547,6 @@ if (CONFIG.depoimentosReais || /[?&]preview\b/.test(location.search)) $('#depoim
   tick(); setInterval(tick, 1000);
   const ajusta = () => document.body.style.setProperty('--alt-faixa', $('#faixa').offsetHeight + 'px');
   ajusta(); addEventListener('resize', ajusta);
-})();
-
-// Mapa da casa
-(function () {
-  const dados = {
-    porta: ['Porta de entrada', 'erva + reza', ['Arruda atrás da porta, para quem chega deixar o peso do lado de fora', 'Benzimento da soleira, depois de visita carregada', 'O sal grosso no canto, e quando trocar']],
-    sala: ['Sala', 'defumação', ['Defumação de alecrim para o clima de briga', 'Benzimento da casa pesada, do fundo até a porta', 'O ramo de guiné contra o olho gordo']],
-    quarto: ['Quarto do casal', 'banho + reza', ['Lavanda debaixo do travesseiro para noites tranquilas', 'Banho de alecrim e manjericão para o cansaço', 'Reza da paz do casal']],
-    criancas: ['Quarto das crianças', 'banho suave', ['Banho suave de camomila para a noite agitada', 'Benzimento da proteção das crianças', 'O saquinho de ervas na cabeceira']],
-    cozinha: ['Cozinha', 'erva + reza', ['Manjericão na janela para a fartura da casa', 'Benzimento do começo de mês', 'A reza da mesa farta']],
-    quintal: ['Quintal e caminhos', 'erva + reza', ['Espada-de-são-jorge no portão', 'Benzimento do trabalho e dos caminhos abertos', 'Onde descartar as ervas depois de usar']],
-  };
-  const p = $('#painel');
-  const mostra = c => { const [t, tag, itens] = dados[c];
-    p.innerHTML = '<h3>' + t + '</h3><span class="tag">' + tag + '</span><ul class="check">' + itens.map(i => '<li>' + i + '</li>').join('') + '</ul>';
-    p.classList.remove('troca'); void p.offsetWidth; p.classList.add('troca'); };
-  $$('.comodos button').forEach(b => b.addEventListener('click', () => {
-    $$('.comodos button').forEach(x => x.setAttribute('aria-selected', x === b ? 'true' : 'false')); mostra(b.dataset.c); }));
-  mostra('porta');
 })();
 
 // Barra fixa: aparece depois do primeiro botão, some perto de outro botão, dos pacotes ou do rodapé
