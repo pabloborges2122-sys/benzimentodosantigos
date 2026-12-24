@@ -545,7 +545,7 @@ $$('[data-checkout]').forEach(a => {
 });
 $$('[data-cta]').forEach(a => a.addEventListener('click', () => { try { if (window.clarity) clarity('event', 'cta_' + a.dataset.cta); } catch (e) {} }));
 
-// Depoimentos (24/12): procura assets/depoimentos/depoimento-01, -02... e para no primeiro número que faltar.
+// Depoimentos (24/12): procura assets/depoimentos/depoimento-01, -02... (pula os que faltarem).
 // Sem nenhum print, a seção continua escondida. Só começa depois que a página carregou, para não atrasar o topo.
 (function () {
   const figs = $$('#depoTrilho figure'), exts = ['jpg', 'jpeg', 'png', 'webp', 'JPG', 'JPEG', 'PNG'];
@@ -554,15 +554,12 @@ $$('[data-cta]').forEach(a => a.addEventListener('click', () => { try { if (wind
     const u = 'assets/depoimentos/depoimento-' + String(n).padStart(2, '0') + '.' + exts[k], im = new Image();
     im.onload = () => ok(u); im.onerror = () => testa(n, k + 1).then(ok); im.src = u;
   });
-  const procura = async () => {
-    let achou = 0;
-    for (let n = 1; n <= figs.length; n++) {
-      const u = await testa(n, 0); if (!u) break;
-      const f = figs[n - 1]; f.querySelector('img').src = u; f.hidden = false; achou++;
-      if (achou === 1) $('#depoimentos').hidden = false;
-      if (achou === 2) $('#depoSetas').hidden = false;
-    }
-  };
+  // procura os 12 números ao mesmo tempo; se faltar um no meio, os outros aparecem do mesmo jeito (24/12)
+  const procura = () => figs.forEach((f, i) => testa(i + 1, 0).then(u => {
+    if (!u) return;
+    f.querySelector('img').src = u; f.hidden = false; $('#depoimentos').hidden = false;
+    if (figs.filter(x => !x.hidden).length > 1) $('#depoSetas').hidden = false;
+  }));
   if (document.readyState === 'complete') procura(); else addEventListener('load', procura);
 })();
 $$('[data-mover]').forEach(b => b.addEventListener('click', () => {
