@@ -155,16 +155,20 @@ mark{color:var(--verm);background:linear-gradient(transparent 58%,var(--marca) 5
 .telas-nav button{width:52px;height:52px;border-radius:50%;border:0;background:var(--verm);color:#fff;font:900 30px/1 var(--titulo);padding-bottom:5px;cursor:pointer}
 .telas-nav button:disabled{opacity:.3;cursor:default}
 
-/* depoimentos estilo WhatsApp (só aparecem quando forem reais) */
-.zap-tela{margin-top:22px;border-radius:16px;overflow:hidden;box-shadow:var(--sombra);background:#efeae2}
-.zap-topo{display:flex;align-items:center;gap:10px;background:#075e54;color:#fff;padding:12px 14px}
-.zap-topo .av{width:38px;height:38px;border-radius:50%;background:#d9fdd3;color:#075e54;display:flex;align-items:center;justify-content:center;font-weight:900}
-.zap-topo b{display:block;font-size:15.5px}
-.zap-topo small{font-size:12px;opacity:.85}
-.zap-msgs{padding:14px 12px 16px;display:grid;gap:8px}
-.bolha{position:relative;max-width:86%;background:#fff;border-radius:2px 12px 12px 12px;padding:9px 11px 17px;font-size:15.5px;line-height:1.4;box-shadow:0 1px 1px rgba(0,0,0,.1)}
-.bolha time{position:absolute;right:9px;bottom:3px;font-size:10.5px;color:#8b8b8b}
-.estrelas{text-align:center;color:#f5b82e;font-size:20px;letter-spacing:3px;margin-top:12px}
+/* depoimentos (24/12, estilo Botica): prints reais em assets/depoimentos/ */
+.depo{background:radial-gradient(ellipse 100% 55% at 50% 0%,#1f4a33,#12301f 75%);padding:40px 0 44px;overflow:hidden}
+.depo h2{color:#fff;text-wrap:balance}
+.depo mark{color:var(--marca);background:none;padding:0}
+.depo .sub{color:#d5e3d8;font-size:17px;margin-top:10px}
+.estrelas5{display:flex;justify-content:center;gap:6px;margin-bottom:14px}
+.estrelas5 svg{width:38px;height:38px;fill:#ffc72e;filter:drop-shadow(0 3px 6px rgba(0,0,0,.35))}
+.carrossel{display:flex;align-items:flex-start;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:18px 16px 10px;margin:0 -16px}
+.carrossel::-webkit-scrollbar{display:none}
+.depo .prints figure{flex:0 0 76%;max-width:310px;margin:0;scroll-snap-align:center;border-radius:26px;overflow:hidden;background:#fff;box-shadow:0 18px 34px -14px rgba(0,0,0,.65)}
+.depo .prints figure[hidden]{display:none}
+.depo .prints img{display:block;width:100%;height:auto}
+.setas{display:flex;justify-content:center;gap:16px;margin-top:10px}
+.setas button{width:50px;height:50px;border-radius:50%;border:0;background:#fff;color:var(--tinta);font:900 28px/1 var(--titulo);padding-bottom:4px;cursor:pointer;box-shadow:0 8px 18px -8px rgba(0,0,0,.5)}
 
 /* bônus */
 .bonus-img{margin-top:20px;border-radius:18px;overflow:hidden;box-shadow:var(--sombra)}
@@ -332,6 +336,32 @@ section{padding:38px 0}
   </div>
 </section>
 
+<!-- DEPOIMENTOS (24/12, estilo Botica). Prints REAIS de clientes em assets/depoimentos/:
+     depoimento-01.jpg, depoimento-02.jpg ... até 12 (aceita .jpg .jpeg .png .webp). A ordem é o número.
+     A seção só aparece quando existe pelo menos o depoimento-01. Passo a passo: PAGINA GUIA - DEPOIMENTOS/ na raiz do projeto. -->
+<section class="depo" id="depoimentos" hidden>
+  <div class="wrap">
+    <div class="estrelas5" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5L7 14.3l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5L7 14.3l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5L7 14.3l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5L7 14.3l-5.3-5 7.2-.9z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.6 7.2.9-5.3 5 1.4 7.1L12 17.9l-6.4 3.5L7 14.3l-5.3-5 7.2-.9z"/></svg></div>
+    <h2>Quem já benzeu a casa <mark>conta como foi</mark></h2>
+    <p class="sub">Arraste para o lado e leia as mensagens.</p>
+    <div class="carrossel prints" id="depoTrilho">
+      <figure hidden><img alt="Depoimento de cliente 1" width="800" height="1600"></figure>
+      <figure hidden><img alt="Depoimento de cliente 2" width="800" height="1600"></figure>
+      <figure hidden><img alt="Depoimento de cliente 3" width="800" height="1600"></figure>
+      <figure hidden><img alt="Depoimento de cliente 4" width="800" height="1600"></figure>
+      <figure hidden><img alt="Depoimento de cliente 5" width="800" height="1600"></figure>
+      <figure hidden><img alt="Depoimento de cliente 6" width="800" height="1600"></figure>
+      <figure hidden><img alt="Depoimento de cliente 7" width="800" height="1600"></figure>
+      <figure hidden><img alt="Depoimento de cliente 8" width="800" height="1600"></figure>
+      <figure hidden><img alt="Depoimento de cliente 9" width="800" height="1600"></figure>
+      <figure hidden><img alt="Depoimento de cliente 10" width="800" height="1600"></figure>
+      <figure hidden><img alt="Depoimento de cliente 11" width="800" height="1600"></figure>
+      <figure hidden><img alt="Depoimento de cliente 12" width="800" height="1600"></figure>
+    </div>
+    <div class="setas" id="depoSetas" hidden><button type="button" aria-label="Anterior" data-mover="-1">‹</button><button type="button" aria-label="Próximo" data-mover="1">›</button></div>
+  </div>
+</section>
+
 <!-- v9. CADA ERVA TEM O SEU SERVIÇO -->
 <section class="ervas">
   <div class="wrap">
@@ -371,25 +401,6 @@ section{padding:38px 0}
     <div class="telas-nav"><button type="button" id="telaAnt" aria-label="Tela anterior">‹</button><span id="telaN" aria-live="polite">1 de 4</span><button type="button" id="telaProx" aria-label="Próxima tela">›</button></div>
     <p class="zap"><span class="zap-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7l8.5 6 8.5-6"/></svg></span><span>Você recebe tudo na hora, no seu e-mail, logo depois do pagamento.</span></p>
     <div class="acao"><a class="btn" href="#preco" data-cta="por-dentro">Quero os +60 benzimentos<small>por R$ 37 · acesso na hora</small></a></div>
-  </div>
-</section>
-
-<!-- 9. DEPOIMENTOS (estilo WhatsApp)
-     Só aparecem com CONFIG.depoimentosReais = true, ou abrindo a página com ?preview.
-     As mensagens abaixo são MODELO de layout: troque pelos depoimentos reais das primeiras compradoras. -->
-<section id="depoimentos" hidden>
-  <div class="wrap">
-    <span class="olho">Quem já está benzendo</span>
-    <h2>O que estão <mark>dizendo</mark></h2>
-    <div class="zap-tela">
-      <div class="zap-topo"><span class="av">M</span><div><b>Nome da cliente</b><small>Cidade, UF · online</small></div></div>
-      <div class="zap-msgs">
-        <!-- MODELO: substituir por depoimento real -->
-        <p class="bolha">[mensagem real da cliente]<time>09:14</time></p>
-        <p class="bolha">[mensagem real da cliente]<time>09:15</time></p>
-      </div>
-    </div>
-    <p class="estrelas">★★★★★</p>
   </div>
 </section>
 
@@ -519,7 +530,6 @@ section{padding:38px 0}
 const CONFIG = {
   precos: { completo: "37,00" },
   checkout: { completo: "https://payment.ticto.app/O7ABD556F" }, // Ticto (18/12)
-  depoimentosReais: false, // true depois de trocar os modelos pelos depoimentos reais
 };
 const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 const num = v => parseFloat(String(v).replace('.', '').replace(',', '.'));
@@ -535,8 +545,30 @@ $$('[data-checkout]').forEach(a => {
 });
 $$('[data-cta]').forEach(a => a.addEventListener('click', () => { try { if (window.clarity) clarity('event', 'cta_' + a.dataset.cta); } catch (e) {} }));
 
-// Depoimentos: só com depoimentos reais (ou ?preview para ver o layout)
-if (CONFIG.depoimentosReais || /[?&]preview\b/.test(location.search)) $('#depoimentos').hidden = false;
+// Depoimentos (24/12): procura assets/depoimentos/depoimento-01, -02... e para no primeiro número que faltar.
+// Sem nenhum print, a seção continua escondida. Só começa depois que a página carregou, para não atrasar o topo.
+(function () {
+  const figs = $$('#depoTrilho figure'), exts = ['jpg', 'jpeg', 'png', 'webp', 'JPG', 'JPEG', 'PNG'];
+  const testa = (n, k) => new Promise(ok => {
+    if (k >= exts.length) return ok(null);
+    const u = 'assets/depoimentos/depoimento-' + String(n).padStart(2, '0') + '.' + exts[k], im = new Image();
+    im.onload = () => ok(u); im.onerror = () => testa(n, k + 1).then(ok); im.src = u;
+  });
+  const procura = async () => {
+    let achou = 0;
+    for (let n = 1; n <= figs.length; n++) {
+      const u = await testa(n, 0); if (!u) break;
+      const f = figs[n - 1]; f.querySelector('img').src = u; f.hidden = false; achou++;
+      if (achou === 1) $('#depoimentos').hidden = false;
+      if (achou === 2) $('#depoSetas').hidden = false;
+    }
+  };
+  if (document.readyState === 'complete') procura(); else addEventListener('load', procura);
+})();
+$$('[data-mover]').forEach(b => b.addEventListener('click', () => {
+  const c = $('#depoTrilho'), f = c.querySelector('figure:not([hidden])');
+  if (f) c.scrollBy({ left: Number(b.dataset.mover) * (f.offsetWidth + 14), behavior: 'smooth' });
+}));
 
 // Faixa: data de hoje e contagem até a meia-noite
 (function () {

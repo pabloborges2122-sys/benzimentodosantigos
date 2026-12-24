@@ -1,0 +1,3 @@
+Coloque aqui os prints dos depoimentos: depoimento-01.jpg, depoimento-02.jpg ... ate depoimento-12.jpg
+(aceita .jpg .jpeg .png .webp; numero sempre com 2 digitos; nao pule numero).
+A secao aparece sozinha na pagina quando existir o depoimento-01.
